@@ -12,7 +12,7 @@ For two CTS URNs, `u1` and `u2`:
 3.  `u1` *contains* `u1` IFF `u1.passageComponent` *contains* `u2.passageComponent` AND `u1.workComponent` *contains* `u2.workComponent`.
 
 
-## Similarity (the `~~` operator)
+## Similarity (the `~~` function)
 
 `u1.workComponent ~~ u2.workComponent` if:
 - `u1.workComponent` *contains*  `u2.workComponent` OR
