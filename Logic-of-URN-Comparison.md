@@ -9,4 +9,21 @@ For two CTS URNs, `u1` and `u2`:
 
 1. `u1.passageComponent` *contains* `u2.passageComponent` IFF every element of `u2.passageComponent` has the same value as the corresponding  element of `u1.passageComponent`.
 2. `u1.workComponent` *contains* `u2.workComponent` IFF every element of `u2.workComponent` has the same value as the corresponding  element of `u1.workComponent`.
-3.  `u1` *contains* `u1` IFF `u1.passageComponent` *contains* `u2.passageComponent` and `u1.workComponent` *contains* `u2.workComponent`.
+3.  `u1` *contains* `u1` IFF `u1.passageComponent` *contains* `u2.passageComponent` AND `u1.workComponent` *contains* `u2.workComponent`.
+
+
+## Similarity (the `~~` operator)
+
+`u1.workComponent ~~ u2.workComponent` if:
+- `u1.workComponent` *contains*  `u2.workComponent` OR
+- `u2.workComponent` *contains*  `u1.workComponent`
+
+
+`u1.passageComponent ~~ u2.passageComponent` if:
+- `u1.passageComponent` *contains*  `u2.passageComponent` OR
+- `u2.passageComponent` *contains*  `u1.passageComponent`
+
+
+`u1 ~~ u2` IFF `u1.passageComponent ~~ u2.passageComponent`  AND `u1.workComponent ~~ u2.workComponent`
+
+Note that the similarity operation is commutative:  `(u1 ~~ u2) == (u2 ~~ u1)`.
