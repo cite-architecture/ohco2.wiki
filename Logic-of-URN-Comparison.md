@@ -1,3 +1,9 @@
+This page summarizes the logic of comparing two CTS URNs.
+
+In the `xcite` library, this should be (but is not yet fully) implemented as a series of `Boolean` functions.
+
+In the `ohco2` library, identically named functions on `Corpus` objects should use the Boolean functions as a filter on the nodes in a Corpus.
+
 #   CTS URNs
 
 For CTS URNs, the logic of URN comparison is determined by the comparison of the two independent hierarchical components identifying work and passage.  The comparison of each component involves comparing each hierarchical element in the component for the first URN to the corresponding component in the second URN.
