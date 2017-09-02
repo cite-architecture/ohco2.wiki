@@ -1,6 +1,6 @@
 This page summarizes the logic of comparing two CTS URNs.
 
-In the `xcite` library, this should be (but is not yet fully) implemented as a series of `Boolean` functions.
+In the `xcite` library, these are fully implemented (as of version 3.0.0) as a series of `Boolean` functions.
 
 In the `ohco2` library, identically named functions on `Corpus` objects should use the Boolean functions as a filter on the nodes in a Corpus.
 
