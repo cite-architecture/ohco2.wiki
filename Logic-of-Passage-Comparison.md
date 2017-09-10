@@ -1,4 +1,4 @@
-The passage component of two CtsUrns can have five possible relations:
+The passage component of two CtsUrns, `u1` and `u1`, can have five possible relations:
 
 -  u1 equals u2
 -  u1 precedes u2 (= u2 follows u1)
