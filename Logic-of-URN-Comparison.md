@@ -5,3 +5,6 @@ See the `xcite` library's wiki page for information on the [Boolean operations c
 In the `ohco2` library, identically named functions on the `CitableNode` object apply the same algebra to compare citable nodes.
 
 In development:  implementing identically named functions to create a new `Corpus` by filtering an existing `Corpus`.
+
+In addition, the `ohco2` library must take account of cases where a pair of CtsUrns with ranges for their passage components overlap each other, and and neither fully contains the other.
+
