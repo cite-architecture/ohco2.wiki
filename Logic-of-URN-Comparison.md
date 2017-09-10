@@ -6,5 +6,5 @@ In the `ohco2` library, identically named functions on the `CitableNode` object 
 
 In development:  implementing identically named functions to create a new `Corpus` by filtering an existing `Corpus`.
 
-In addition, the `ohco2` library must take account of cases where a pair of CtsUrns with ranges for their passage components overlap each other, and and neither fully contains the other.
+In addition, the `ohco2` library must take account of [cases where a pair of CtsUrns with ranges for their passage components overlap each other](https://github.com/cite-architecture/ohco2/wiki/Logic-of-Passage-Comparison), and and neither fully contains the other.
 
