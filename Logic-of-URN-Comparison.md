@@ -7,9 +7,9 @@ A `CtsUrn` can be applied to a `Corpus` to create a new `Corpus`.  Both the pass
 
 
 
--   URN similarity (`~~`)
--   URN containment (`>=`)
--   URN exclusion (`><`)
+-   URN similarity (`~~`) (Conceptually:  can match contained or containing parts of each hierarchy, so can match not only ancestors, descendants and contained siblings but "cousins" in parallel containment)
+-   URN containment (`>=`) (Matches only material contained in both the passage and work hierarchy.)
+-   URN exclusion (`><`) (Complement of URN containment:  nodes outside the direct descendants of both passage and work hierarchies.)
 
 
 
